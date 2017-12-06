@@ -12,5 +12,5 @@ An implication of this inland trade is the reliance on navigable rivers. The con
 
 ## Works Cited
 
-Ripoliles, Pierre and William E Metcalf. “the Ancient Coinage of the Iberian Peninsula.” The Oxford Handbook of Greek and Roman Coinage, Oxford University Press, 2012.
+Ripoliles, Pierre and William E Metcalf. "The Ancient Coinage of the Iberian Peninsula.” The Oxford Handbook of Greek and Roman Coinage, Oxford University Press, 2012.
 
