@@ -12,7 +12,7 @@ Coinage during the Roman Republic typically depicted deities, and moneyers had t
 
 ### Coinage of the Late Republic 
 
-Two coins in the collection of the Worcester Art Museum which are from the Late Republic are coins 2001.281 and 2001.282. Both were minted by Julius Caesar, and thus are at the very beginning of a transitional period that would begin with Caesar’s earlier coinage and end with Augustus's imperial coinage. Though Caesar would later initiate a drastic change in the norm for types and legends of Republican coins, these two coins have obverses which follow Republican traditions.
+Two coins in the collection of the Worcester Art Museum which represent trends from the Late Republic are 2001.281 and 2001.282. Both were minted by Julius Caesar, and thus are at the very beginning of a transitional period that would begin with Caesar’s earlier coinage and end with Augustus's imperial coinage. Though Caesar would later initiate a drastic change in the norm for types and legends of Republican coins, these two coins have obverses which follow Republican traditions.
 
 ![](http://vps343.pairvps.com:8080/emuseum/internal/media/dispatcher/103334/resize:format=full)
 
