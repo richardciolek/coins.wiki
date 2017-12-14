@@ -50,6 +50,7 @@ In summary, the standardization of Roman coinage by Augustus mirrors his consoli
 
 ### Notes 
 <sup>1</sup> We, at this time, are unable to access data on Coinage of the Roman Republic Online because of the way the data is formatted. Therefore, the evidence in the section is heavily reliant on secondary scholarship and is only able to be supported by specific examples from the WAM. 
+
 <sup>2</sup> Note that assessing the style of portraiture of Octavian/Augustus, and whether later emperors styled themselves in a "Roman" manner is beyond the scope of this paper. Rather, we are illustrating with OCRE data and a few  examples from the WAM how one Hellenistic appears exclusively under Octavian, and falls out of use during the Julio-Claudian dynasty.  
 
 
