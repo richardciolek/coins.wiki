@@ -1,11 +1,10 @@
 ## The Development of Coin Types and Legends During the Early Julio-Claudian Dynasty
 
+_Richard Ciolek, Nicholas Guarracino, Allyn Waller_
+
 ### Abstract
 We focused our study on the development of obverse types and legends which occurred as the Republic became the Empire, and how Julius Caesar and Augustus shaped Roman coinage at this time. This development is clearly illustrated by the examples we have seen in the Worcester Art Museum and from data found on Online Coinage of the Roman Empire.
 
-Richard Ciolek
-Nicholas Guarracino
-Allyn Waller
 
 ### Introduction and Background of Late Republican Coinage 
 
