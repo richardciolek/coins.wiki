@@ -3,7 +3,7 @@
 _Richard Ciolek, Nicholas Guarracino, Allyn Waller_
 
 ### Abstract
-We focused our study on the development of obverse types and legends which occurred as the Republic became the Empire, and how Julius Caesar and Augustus shaped Roman coinage at this time. This development is clearly illustrated by the examples we have seen in the Worcester Art Museum and from data found on Online Coinage of the Roman Empire.
+We focused our study on the development of obverse types and legends during the so called Roman Revolution, when Republic became transitioned into the Principate, and how Julius Caesar and Augustus shaped Roman coinage at this time. This development is clearly illustrated by the examples we have seen in the Worcester Art Museum and from data found on Online Coinage of the Roman Empire.
 
 
 ### Introduction and Background of Late Republican Coinage 
@@ -38,7 +38,7 @@ Moreover, Burnett notes that Octavian’s portraits in this period typically res
 
 ### Forming the Imperial Standard
 
-Once he took the name of Augustus, the legends and types of the first emperor’s coinage became more standard, and a model which his successors followed seems to be established. Namely, legends begin to appear on the obverse side, instead of on the reverse as in 2001.288. While many of Augustus' coin issues feature no obverse legend, many more contain some feature some form of Augustus' name on the obverse (see Fig. III) Of 673 issues of Augustus cataloged in OCRE, 556 have some legend on the obverse. Moreover, nearly every Julio-Claudian coin issue after Augustus had an obverse legend. Of all 906 coin issues, 8 where blank. 
+Once he took the name of Augustus, the legends and types of the first emperor’s coinage became more standard, and a model which his successors followed seems to be established. Namely, legends begin to appear on the obverse side, instead of on the reverse as in 2001.288. While many of Augustus' coin issues feature no obverse legend, many more contain some feature some form of Augustus' name on the obverse (see Fig. III). Of 673 issues of Augustus cataloged in OCRE, 556 have some legend on the obverse. Moreover, nearly every Julio-Claudian coin issue after Augustus had an obverse legend. Of all 906 coin issues, 8 where blank. 
 
 
 **Fig. III**
