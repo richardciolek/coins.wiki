@@ -20,7 +20,7 @@ After the assassination of Julius Caesar in 44 BC and the establishment of the S
 
 A bust of the reigning emperor (or in some cases, members of the Imperial family) on the obverse of the coin would become a major hallmark of coinage during the principate. Julius Caesar was the first living Roman to have his portrait on a coin (Burnett, 72). This trend appears to have significantly altered the design of Roman coinage. Woytek notes that Roman generals such as Brutus or Mark Antony took advantage of this, and began to mint coinage with their own busts (328). Octavian, too, participated in this trend, as is evident by several of his coins (2001.238, 2001.255, 2001.283, 2001.284, 2001.285). 2001.285 was not actually minted by Octavian, but one of his general, Salvivus. Because this coin portrays Octavian’s portrait even though it has Salvivus’ name, it is possible that by 27 BC the Emperor's monopoly over depictions on portraits was already established.  
 
-It’s also worth noting the Hellenistic nature of some of Octavian’s earlier issues. For instance, Hellenistic coins frequently featured the portrait of the monarch on the obverse with no legend and a reverse legend with some deity on the reverse. Octavian, initially, seems to strike coinage with no obverse legend, something that differs distinctly from later trends. Data from OCRE indicates that he minted 66 distinct issues which contain his portrait on the obverse and exclusively had legends on the reverse. However, most of these appear concentrated towards the beginning of his reign. (See Fig. I) 
+It’s also worth noting the Hellenistic nature of some of Octavian’s earlier issues. For instance, Hellenistic coins frequently featured the portrait of the monarch on the obverse with no legend and a reverse legend with some deity on the reverse. Octavian, initially, seems to strike coinage with no obverse legend, something that differs distinctly from later trends. Data from OCRE indicates that he minted 66 distinct issues which contain his portrait on the obverse and exclusively had legends on the reverse. However, most of these appear concentrated towards the beginning of his reign (See Fig. I).
 
 **Fig. I**
 ![](https://i.imgur.com/SDn2HB1.png)
@@ -30,7 +30,7 @@ It’s also worth noting the Hellenistic nature of some of Octavian’s earlier 
 
 
 
-Moreover data from all Roman emperors through Domitian illustrate that, Augustus, by far, issued more coins without an obverse legend than all other emperors before 96 AD, and Augustus and Tiberius were the only Julio-Claudians to do so. (Fig II). 
+Moreover data from all Roman emperors through Domitian illustrate that, Augustus, by far, issued more coins without an obverse legend than all other emperors before 96 AD, and Augustus and Tiberius were the only Julio-Claudians to do so (Fig II). 
 
 This suggests, that the lack of an obverse legend as seen on Hellenistic coins fades out as Augustus establishes a model of coinage that his successors would follow.  
 
