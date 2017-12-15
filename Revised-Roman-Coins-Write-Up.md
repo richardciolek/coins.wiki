@@ -52,10 +52,9 @@ Furthermore, the obverse legend also seems to follow a pattern which revolves ar
 
 This concept is also illustrated by three of the coins in the WAM gallery (2001.288, 2001.239, 2001.258). For instance, the obverse legend of 2001.239 contains Augustus’ name (CAESAR AVGVSTVS) followed by titles (DIVI F PP). Similarly, the obverse legend of 2002.258 begins with the name of Claudius and ends with a series of titles (PM TR P IMP PP). 2001.258  also follows this convention. This suggests that by the time Augustus had died, he had created a standard formula for the obverse type and legend that differed from earlier Republican coinage. Burnett asserts that Augustus’ successors adopted his style of coinage to legitimize their rule. (75)  If this is the case, then it would also explain the similarity of the bust of Gaius on 2001.258 to that of Augustus’ in 2001.288.
 
-The type, like the legend, also becomes standardized during Augustus’ reign. Most coins of the empire feature a bust of a member of the ruling family (most often the emperor himself) as the obverse type.
+The type, like the legend, also becomes standardized during Augustus’ reign. Most coins of the empire feature a bust of a member of the ruling family (most often the emperor himself) as the obverse type (Wolters, 340). One can observe this in OCRE. Of the 906 issues of the Julio-Claudians after Augustus, 797 contained a bust of the living emperor as the type on the obverse. 
 
-
- (Wolters, 340). As previously mentioned, these busts tend to look similar, with Augustus’ successors modeling their bust upon his. Furthermore, the style of portraits during the Julio-Claudians differed from some of the coinage put out by Octavian before 27 BC. The bust of Octavian on the obverse on 2001.238, for instance, looks very different from that of 2001.288. Age cannot explain the difference, because, as Wolters notes, Augustus adopted a youthful portrait throughout his reign (340). Indeed, Augustus on 2001.288 still looks young, despite the fact the coin would have been minted between 2 BC and 4 AD when he was in his sixties. Burnett notes that the later portraits of Augustus are based on classical busts, not those of Hellenistic monarchs. (73). If this is the case, it would suggest that there was a clear difference between earlier and later types on the obverse of Augustus’ coins.<sup>4</sup>
+As previously mentioned, these busts tend to look similar, with Augustus’ successors modeling their bust upon his. Furthermore, the style of portraits during the Julio-Claudians differed from some of the coinage put out by Octavian before 27 BC. The bust of Octavian on the obverse on 2001.238, for instance, looks very different from that of 2001.288. Age cannot explain the difference, because, as Wolters notes, Augustus adopted a youthful portrait throughout his reign (340). Indeed, Augustus on 2001.288 still looks young, despite the fact the coin would have been minted between 2 BC and 4 AD when he was in his sixties. Burnett notes that the later portraits of Augustus are based on classical busts, not those of Hellenistic monarchs. (73). If this is the case, it would suggest that there was a clear difference between earlier and later types on the obverse of Augustus’ coins.
 
 ### Conclusion
 
@@ -65,6 +64,8 @@ In summary, the standardization of Roman coinage by Augustus mirrors his consoli
 <sup>1</sup> We, at this time, are unable to access data on Coinage of the Roman Republic Online because of the way the data is formatted. Therefore, the evidence in the section is heavily reliant on secondary scholarship and is only able to be supported by specific examples from the WAM. 
 
 <sup>2</sup> Note that assessing the style of portraiture of Octavian/Augustus, and whether later emperors styled themselves in a "Roman" manner is beyond the scope of this paper. Rather, we are illustrating with OCRE data and a few  examples from the WAM how one Hellenistic appears exclusively under Octavian, and falls out of use during the Julio-Claudian dynasty.  
+
+<sup>3</sup> It is difficult to get exact numbers here, as the slightest variation on the name the of a title will result in it being considered different. 
 
 
 
