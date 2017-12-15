@@ -41,7 +41,7 @@ Moreover, Burnett notes that Octavian’s portraits in this period typically res
 Once he took the name of Augustus, the legends and types of the first emperor’s coinage became more standard, and a model which his successors followed seems to be established. Namely, legends begin to appear on the obverse side, instead of on the reverse as in 2001.288. While many of Augustus' coin issues feature no obverse legend, many more contain some feature some form of Augustus' name on the obverse (see Fig. III) Of 673 issues of Augustus cataloged in OCRE, 556 have some legend on the obverse. Moreover, nearly every Julio-Claudian coin issue after Augustus had an obverse legend. Of all 906 coin issues, 8 where blank. 
 
 
-**Fig. III***
+**Fig. III**
 ![](https://i.imgur.com/RRLq3aA.png)
 
 **Fig, IV**
